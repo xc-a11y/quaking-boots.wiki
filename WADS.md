@@ -1,1 +1,1 @@
-[INSERT WADS]
+Uses the traditional Quake Wad Textures.
