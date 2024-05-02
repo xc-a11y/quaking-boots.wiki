@@ -20,7 +20,7 @@
 - Added moving platforms
 - Added Items
 
-v2 - Changes
+## v2 - Changes
 - Fixed Stairs
 - Added Ramp
 - Added Small Area above the back
